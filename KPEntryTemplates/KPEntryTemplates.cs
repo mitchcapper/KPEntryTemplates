@@ -127,7 +127,7 @@ namespace KPEntryTemplates {
 		}
 		public override string UpdateUrl {
 			get {
-				return "http://mitchcapper.com/keepass_versions.txt?KPET&KPV=" + PwDefs.VersionString;
+				return "https://raw.githubusercontent.com/mitchcapper/KPEntryTemplates/master/keepass_versions.txt";
 			}
 		}
 		public override void Terminate() {
